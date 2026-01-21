@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "circuit-electron": {
+      "command": "npx",
+      "args": ["@snowfort/circuit-electron@latest"]
+    },
+    "circuit-web": {
+      "command": "npx",
+      "args": ["@snowfort/circuit-web@latest"]
+    }
+  }
+}
